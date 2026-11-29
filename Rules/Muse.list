@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,muse.ai
 # Client API and cloud agent sessions
 # https://github.com/barkleesanders/muse-endo-teardown
 DOMAIN,hatch-api.meta.ai
+DOMAIN,graph.facebook.com
 DOMAIN-SUFFIX,metaaivm.com
 
 # Shared links, app content and agent-hosted apps
