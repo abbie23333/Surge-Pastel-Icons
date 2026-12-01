@@ -1,0 +1,41 @@
+# Meta Muse AI — Surge remote RULE-SET
+# Scope: the standalone Muse personal agent.
+# Format: https://manual.nssurge.com/rules/ruleset.html
+
+# Web, sign-in and developer connectors
+# https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
+# https://platform.muse.ai/docs
+DOMAIN-SUFFIX,muse.ai
+
+# Client API and cloud agent sessions
+# https://github.com/barkleesanders/muse-endo-teardown
+DOMAIN,hatch-api.meta.ai
+DOMAIN,graph.facebook.com
+DOMAIN-SUFFIX,metaaivm.com
+
+# Shared links, app content and agent-hosted apps
+# https://blog.claroc.io/ghostshares-muse-passive-dns
+DOMAIN-SUFFIX,cf.metaaiusercontent.com
+# https://nullgen.ai/block/muse
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN,meta-agents-apps.workers.dev
+
+# Meta shared services and adjacent products (inactive).
+# Keep Instagram routing independent. Surge cannot distinguish products that
+# use the same hostname with these domain rules.
+# DOMAIN-SUFFIX,instagram.com
+# DOMAIN-SUFFIX,cdninstagram.com
+# DOMAIN-SUFFIX,ig.me
+# DOMAIN-SUFFIX,facebook.com
+# DOMAIN-SUFFIX,facebook.net
+# DOMAIN-SUFFIX,fbcdn.net
+# DOMAIN-SUFFIX,fbsbx.com
+# DOMAIN-SUFFIX,meta.com
+# DOMAIN-SUFFIX,meta.ai
+# DOMAIN-SUFFIX,metaaiusercontent.com
+# DOMAIN,accountscenter.meta.com
+# DOMAIN,auth.meta.com
+# DOMAIN,graph.meta.ai
+# DOMAIN,api.meta.ai
+# DOMAIN,dev.meta.ai
+# DOMAIN,ai.meta.com
