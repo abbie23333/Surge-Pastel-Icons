@@ -1,0 +1,13 @@
+payload:
+  # Muse AI
+  - DOMAIN-SUFFIX,muse.ai
+
+  # API and cloud agent sessions
+  - DOMAIN,hatch-api.meta.ai
+  - DOMAIN,graph.facebook.com
+  - DOMAIN-SUFFIX,metaaivm.com
+
+  # Shared links and hosted apps
+  - DOMAIN-SUFFIX,cf.metaaiusercontent.com
+  - DOMAIN-SUFFIX,ecto1usercontent.com
+  - DOMAIN,meta-agents-apps.workers.dev
